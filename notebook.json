@@ -1,0 +1,21 @@
+{
+  "name": "The Mindset Manifesto",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "mindset",
+  "type": "knowledge-notebook",
+  "description": "Mindset principles, mental frameworks, and psychological insights",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "mindset",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
